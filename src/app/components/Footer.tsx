@@ -159,6 +159,9 @@ export default function Footer() {
             </span>
           </div>
         </div>
+        <p className="mx-auto max-w-7xl px-4 pb-6 text-center text-xs leading-relaxed text-white/45 sm:px-6 sm:text-left lg:px-10 lg:pb-7 lg:text-sm xl:px-12">
+          Il sito utilizza immagini generate con IA a fini promozionali.
+        </p>
       </div>
     </footer>
   );

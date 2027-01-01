@@ -185,6 +185,10 @@ export default function PrivacyPolicy() {
         </p>
       </div>
 
+      <p className="mb-4 text-[#232325]">
+        Il sito utilizza immagini generate con IA a fini promozionali.
+      </p>
+
       <h2 className="mt-10 mb-3 text-xl font-semibold text-[#232325]">
         Contatti
       </h2>
@@ -194,7 +198,7 @@ export default function PrivacyPolicy() {
       </p>
 
       <p className="mt-10 text-sm text-[#727575]">
-        Ultimo aggiornamento: 26/05/2026
+        Ultimo aggiornamento: 01/01/2027
       </p>
 
       <div className="mt-12">
